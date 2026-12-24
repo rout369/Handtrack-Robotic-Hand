@@ -1,0 +1,21 @@
+clip: data/open_palm_w1.jsonl  mode: --fast  date: 2026-12-08T08:43:03Z
+
+==== Pipeline summary: 1100 frames, 2026 hands, 0 bad lines ====
+Metric (ms)                        mean      p50      p95      max
+Camera frame interval              1.01     0.99     1.76     6.90
+Python capture -> send             0.00     0.00     0.00     0.04
+Transfer Python -> C++ *           9.63     9.32    11.90    15.00
+C++ parse JSON                     0.96     0.94     1.42     9.28
+C++ filter + classify              0.03     0.02     0.05     0.29
+C++ total (parse+classify)         0.99     0.97     1.47     9.38
+End-to-end latency *              10.61    10.31    13.00    16.50
+
+Rates: camera 991.5 FPS (capture stamps) | C++ received 984.5 FPS
+JSON parsing is 97% of the C++ time per frame.
+
+Targets (from the roadmap, not guarantees):
+  camera >= 20 FPS ........ PASS (991.5)
+  C++ total p95 < 5 ms .... PASS (1.47 ms)
+
+* These use the Python and C++ wall clocks. They are exact only if both run on
+  the same clock (e.g. both on Windows). Across Windows/WSL the clocks can differ.

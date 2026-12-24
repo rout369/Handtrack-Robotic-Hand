@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HandTrack - robot hand</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; background: #14171c; color: #d8dee9; font: 13px/1.4 system-ui, sans-serif; overflow: hidden; }
+  #view { position: fixed; inset: 0; }
+  #panel { position: fixed; top: 0; left: 0; bottom: 0; width: 270px; overflow-y: auto; padding: 10px 12px; box-sizing: border-box;
+           background: rgba(20,23,28,.88); border-right: 1px solid #2c323c; }
+  #panel h1 { font-size: 15px; margin: 0 0 6px; }
+  #panel h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #8aa0b8; margin: 12px 0 4px; }
+  .row { display: flex; align-items: center; gap: 6px; margin: 2px 0; }
+  .row label { width: 78px; flex: none; color: #aab4c2; }
+  .row input[type=range] { flex: 1; min-width: 0; }
+  .row .val { width: 38px; text-align: right; font-variant-numeric: tabular-nums; }
+  button { background: #2a3140; color: #d8dee9; border: 1px solid #3a4356; border-radius: 4px; padding: 3px 8px; cursor: pointer; }
+  button:hover { background: #343d50; }
+  #hud { margin: 6px 0; padding: 6px 8px; background: #1b2028; border-radius: 4px; }
+  #hud div { display: flex; justify-content: space-between; }
+  .ok { color: #8fd18f; } .warn { color: #e5c07b; } .bad { color: #e06c75; }
+  #msg { position: fixed; right: 12px; bottom: 10px; color: #8aa0b8; max-width: 50%; text-align: right; }
+</style>
+</head>
+<body>
+<div id="view"></div>
+<div id="panel">
+  <h1>Robot hand</h1>
+  <div id="hud">
+    <div><span>Camera link</span><span id="h-link" class="warn">connecting...</span></div>
+    <div><span>Tracking</span><span id="h-track">-</span></div>
+    <div><span>Pose rate</span><span id="h-rate">-</span></div>
+    <div><span>Latency (capture to browser)</span><span id="h-lat">-</span></div>
+  </div>
+  <div class="row"><input type="checkbox" id="live" checked><label for="live" style="width:auto">Follow the camera (live)</label></div>
+  <div class="row"><input type="checkbox" id="demo"><label for="demo" style="width:auto">Demo animation</label></div>
+  <div style="margin:6px 0">
+    <button id="v-palm">Palm</button> <button id="v-back">Back</button> <button id="v-side">Side</button> <button id="reset">Reset pose</button>
+  </div>
+  <div id="sliders"></div>
+</div>
+<div id="msg">Loading the model...</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="vendor/GLTFLoader.js"></script>
+<script src="vendor/OrbitControls.js"></script>
+<script src="rigpose.js"></script>
+<script src="posecontrol.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>

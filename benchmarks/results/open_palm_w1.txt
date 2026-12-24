@@ -1,0 +1,23 @@
+clip: data/open_palm_w1.jsonl  mode: realtime  date: 2026-12-13T13:53:48Z
+
+==== Pipeline summary: 1100 frames received, 1070 measured (first 30 skipped as warm-up) ====
+2026 hands seen, 0 bad lines
+
+Metric (ms)                        mean      p50      p95      max
+Camera frame interval             34.11    33.33    33.73   867.96
+Python capture -> send             0.00     0.00     0.01     0.08
+Transfer Python -> C++ *           0.73     0.65     1.34     7.90
+End-to-end latency *               1.07     0.96     1.83     8.19
+C++ parse JSON                     0.30     0.27     0.54     0.92
+C++ filter + classify              0.03     0.03     0.05     0.12
+C++ total (parse+classify)         0.33     0.30     0.58     0.95
+
+Camera: 29.3 FPS average | 30.0 typical (median) | 29.6 in the slowest 5% of frames
+C++ received: 29.3 FPS
+JSON parsing is 91% of the C++ time per frame.
+
+Targets (from the roadmap, not guarantees):
+  camera >= 20 FPS ........ PASS (29.3 average)
+  C++ total p95 < 5 ms .... PASS (0.58 ms)
+
+* Valid only because you said both programs share one clock.

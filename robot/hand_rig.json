@@ -1,0 +1,693 @@
+{
+ "model": "hand.glb",
+ "note": "pivot/axis are in the frame of the GLB 'Root' node; *_world are after the Sketchfab axis flip. Positive angle: fingers/thumb CLOSE, wrist_flex bends toward the palm, wrist_dev swings toward the thumb. Limits are provisional (degrees).",
+ "root_matrix_column_major": [
+  0.0,
+  -1.0,
+  -0.0,
+  0.0,
+  -0.0,
+  -0.0,
+  1.0,
+  0.0,
+  -1.0,
+  -0.0,
+  -0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  1.0
+ ],
+ "fingers": {
+  "index": [
+   "index_mcp",
+   "index_pip",
+   "index_dip"
+  ],
+  "middle": [
+   "middle_mcp",
+   "middle_pip",
+   "middle_dip"
+  ],
+  "ring": [
+   "ring_mcp",
+   "ring_pip",
+   "ring_dip"
+  ],
+  "pinky": [
+   "pinky_mcp",
+   "pinky_pip",
+   "pinky_dip"
+  ]
+ },
+ "thumb": [
+  "thumb_cmc",
+  "thumb_mcp",
+  "thumb_ip"
+ ],
+ "wrist": [
+  "wrist_flex",
+  "wrist_dev"
+ ],
+ "joints": {
+  "wrist_flex": {
+   "parent": null,
+   "pivot_world": [
+    3.0,
+    -3.86285,
+    0.00017
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    3.86285,
+    0.00017,
+    -3.0
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [],
+   "limits_deg": [
+    -70,
+    80
+   ],
+   "axis_eigenvalues": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wrist_dev": {
+   "parent": "wrist_flex",
+   "pivot_world": [
+    3.0,
+    -3.86285,
+    0.00017
+   ],
+   "axis_world": [
+    -0.00514,
+    0.99996,
+    0.0068
+   ],
+   "pivot": [
+    3.86285,
+    0.00017,
+    -3.0
+   ],
+   "axis": [
+    -0.99996,
+    0.0068,
+    0.00514
+   ],
+   "parts": [
+    "Sphere.008",
+    "Cylinder.017",
+    "Cylinder.012",
+    "Cylinder.009",
+    "Cylinder.008",
+    "Cylinder.002",
+    "Cube.025"
+   ],
+   "limits_deg": [
+    -30,
+    20
+   ],
+   "axis_eigenvalues": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "index_mcp": {
+   "parent": "wrist_dev",
+   "pivot_world": [
+    -0.19801,
+    -4.10741,
+    0.65864
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    4.10741,
+    0.65864,
+    0.19801
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.026",
+    "Cylinder.006"
+   ],
+   "limits_deg": [
+    0,
+    90
+   ],
+   "axis_eigenvalues": [
+    0.01045,
+    0.01045,
+    0.0112
+   ]
+  },
+  "index_pip": {
+   "parent": "index_mcp",
+   "pivot_world": [
+    -0.8546,
+    -4.09872,
+    0.65916
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    4.09872,
+    0.65916,
+    0.8546
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.027",
+    "Cylinder.007"
+   ],
+   "limits_deg": [
+    0,
+    110
+   ],
+   "axis_eigenvalues": [
+    0.0073,
+    0.0073,
+    0.01382
+   ]
+  },
+  "index_dip": {
+   "parent": "index_pip",
+   "pivot_world": [
+    -1.5388,
+    -4.02349,
+    0.6584
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    4.02349,
+    0.6584,
+    1.5388
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.028"
+   ],
+   "limits_deg": [
+    0,
+    80
+   ],
+   "axis_eigenvalues": [
+    0.00534,
+    0.00534,
+    0.0101
+   ]
+  },
+  "middle_mcp": {
+   "parent": "wrist_dev",
+   "pivot_world": [
+    -0.1968,
+    -4.15869,
+    0.1007
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    4.15869,
+    0.1007,
+    0.1968
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.031",
+    "Cylinder.011"
+   ],
+   "limits_deg": [
+    0,
+    90
+   ],
+   "axis_eigenvalues": [
+    0.01045,
+    0.01045,
+    0.0112
+   ]
+  },
+  "middle_pip": {
+   "parent": "middle_mcp",
+   "pivot_world": [
+    -0.91203,
+    -4.14406,
+    0.10122
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    4.14406,
+    0.10122,
+    0.91203
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.030",
+    "Cylinder.010"
+   ],
+   "limits_deg": [
+    0,
+    110
+   ],
+   "axis_eigenvalues": [
+    0.0073,
+    0.0073,
+    0.01382
+   ]
+  },
+  "middle_dip": {
+   "parent": "middle_pip",
+   "pivot_world": [
+    -1.64201,
+    -4.06909,
+    0.10046
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    4.06909,
+    0.10046,
+    1.64201
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.029"
+   ],
+   "limits_deg": [
+    0,
+    80
+   ],
+   "axis_eigenvalues": [
+    0.00534,
+    0.00534,
+    0.0101
+   ]
+  },
+  "ring_mcp": {
+   "parent": "wrist_dev",
+   "pivot_world": [
+    -0.06548,
+    -4.0704,
+    -0.41968
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    4.0704,
+    -0.41968,
+    0.06548
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.034",
+    "Cylinder.014"
+   ],
+   "limits_deg": [
+    0,
+    90
+   ],
+   "axis_eigenvalues": [
+    0.01045,
+    0.01045,
+    0.01403
+   ]
+  },
+  "ring_pip": {
+   "parent": "ring_mcp",
+   "pivot_world": [
+    -0.72207,
+    -4.06171,
+    -0.42
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    4.06171,
+    -0.42,
+    0.72207
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.033",
+    "Cylinder.013"
+   ],
+   "limits_deg": [
+    0,
+    110
+   ],
+   "axis_eigenvalues": [
+    0.0073,
+    0.0073,
+    0.01238
+   ]
+  },
+  "ring_dip": {
+   "parent": "ring_pip",
+   "pivot_world": [
+    -1.40628,
+    -3.98648,
+    -0.42072
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    3.98648,
+    -0.42072,
+    1.40628
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.032"
+   ],
+   "limits_deg": [
+    0,
+    80
+   ],
+   "axis_eigenvalues": [
+    0.00534,
+    0.00534,
+    0.00904
+   ]
+  },
+  "pinky_mcp": {
+   "parent": "wrist_dev",
+   "pivot_world": [
+    0.14621,
+    -3.97203,
+    -0.88489
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    3.97203,
+    -0.88489,
+    -0.14621
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.035",
+    "Cylinder.015"
+   ],
+   "limits_deg": [
+    0,
+    90
+   ],
+   "axis_eigenvalues": [
+    0.00713,
+    0.00713,
+    0.00958
+   ]
+  },
+  "pinky_pip": {
+   "parent": "pinky_mcp",
+   "pivot_world": [
+    -0.39626,
+    -3.96485,
+    -0.88516
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    3.96485,
+    -0.88516,
+    0.39626
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.036",
+    "Cylinder.016"
+   ],
+   "limits_deg": [
+    0,
+    110
+   ],
+   "axis_eigenvalues": [
+    0.00499,
+    0.00499,
+    0.00845
+   ]
+  },
+  "pinky_dip": {
+   "parent": "pinky_pip",
+   "pivot_world": [
+    -0.96154,
+    -3.9027,
+    -0.88575
+   ],
+   "axis_world": [
+    -0.0,
+    0.0,
+    -1.0
+   ],
+   "pivot": [
+    3.9027,
+    -0.88575,
+    0.96154
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "parts": [
+    "Cube.037"
+   ],
+   "limits_deg": [
+    0,
+    80
+   ],
+   "axis_eigenvalues": [
+    0.00364,
+    0.00364,
+    0.00617
+   ]
+  },
+  "thumb_cmc": {
+   "parent": "wrist_dev",
+   "pivot_world": [
+    1.31505,
+    -3.70866,
+    0.55662
+   ],
+   "axis_world": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "pivot": [
+    3.70866,
+    0.55662,
+    -1.31505
+   ],
+   "axis": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "parts": [
+    "Cube.017",
+    "Cylinder.004"
+   ],
+   "limits_deg": [
+    0,
+    60
+   ],
+   "axis_eigenvalues": [
+    0.001,
+    0.05398,
+    0.05398
+   ]
+  },
+  "thumb_mcp": {
+   "parent": "thumb_cmc",
+   "pivot_world": [
+    0.91762,
+    -3.36925,
+    1.11072
+   ],
+   "axis_world": [
+    -0.25332,
+    -0.87733,
+    0.40759
+   ],
+   "pivot": [
+    3.36925,
+    1.11072,
+    -0.91762
+   ],
+   "axis": [
+    0.87733,
+    0.40759,
+    0.25332
+   ],
+   "parts": [
+    "Cube.018",
+    "Cylinder.005"
+   ],
+   "limits_deg": [
+    0,
+    70
+   ],
+   "axis_eigenvalues": [
+    0.00625,
+    0.00625,
+    0.02043
+   ]
+  },
+  "thumb_ip": {
+   "parent": "thumb_mcp",
+   "pivot_world": [
+    0.31154,
+    -3.17992,
+    1.34597
+   ],
+   "axis_world": [
+    -0.2198,
+    -0.89102,
+    0.39721
+   ],
+   "pivot": [
+    3.17992,
+    1.34597,
+    -0.31154
+   ],
+   "axis": [
+    0.89102,
+    0.39721,
+    0.2198
+   ],
+   "parts": [
+    "Cube.019"
+   ],
+   "limits_deg": [
+    0,
+    80
+   ],
+   "axis_eigenvalues": [
+    0.00461,
+    0.00461,
+    0.01506
+   ]
+  }
+ },
+ "wrist_cut": {
+  "parts": [
+   "Cube.014",
+   "Cylinder",
+   "Cylinder.001",
+   "Cylinder.018"
+  ],
+  "plane_point_world": [
+   3.0,
+   -3.86285,
+   0.00017
+  ],
+  "plane_normal_world": [
+   0.99822,
+   0.00473,
+   0.0594
+  ],
+  "plane_point": [
+   3.86285,
+   0.00017,
+   -3.0
+  ],
+  "plane_normal": [
+   -0.00473,
+   0.0594,
+   -0.99822
+  ],
+  "moving_joint": "wrist_dev"
+ }
+}
