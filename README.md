@@ -1,6 +1,16 @@
 
 # HandTrack → Robotic Hand
 
+<p align="center">
+  <img src="fixed.png" alt="Hand tracking input" width="45%">
+  &nbsp;&nbsp;
+  <img src="pose3.png" alt="3D robotic hand output" width="45%">
+</p>
+<p align="center">
+  <sub>Live hand tracking input</sub> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <sub>3D robotic hand output</sub>
+</p>
+
 Point a webcam at your hand, and a 3D robotic hand copies your fingers and wrist in real time — no gloves, no controller, just a camera and code.
 
 ```
